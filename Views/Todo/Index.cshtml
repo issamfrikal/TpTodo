@@ -1,0 +1,41 @@
+﻿@model List<todo>
+
+<h1>Liste des Todos enregistrés</h1>
+<a asp-controller="Todo" asp-action="Add" class="btn btn-primary"> Ajouter le Todo</a>
+
+@if (Model == null|| !Model.Any() )
+{
+    <div class="alert alert-info">Aucun todo dans la session.</div>
+    
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Libellé</th>
+                <th>Description</th>
+                <th>État</th>
+                <th>Date limite</th>
+                <th>action</th>
+
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.libellle</td>
+                    <td>@item.description</td>
+                    <td>@item.state</td>
+                    <td>@item.dateLimite</td>
+                    <td>
+                        <a asp-controller="Todo" asp-action="update" asp-route-id="@item.Id" class="btn btn-primary">Modifier</a>
+                        <a asp-controller="Todo" asp-action="delete" asp-route-id="@item.Id" class="btn btn-danger" >supprimer</a>
+
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

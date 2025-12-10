@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|c:\\users\\moi\\desktop\\mon espace de travail\\todo\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|c:\\users\\moi\\desktop\\mon espace de travail\\todo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|c:\\users\\moi\\desktop\\mon espace de travail\\todo\\views\\todo\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|solutionrelative:views\\todo\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|c:\\users\\moi\\desktop\\mon espace de travail\\todo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|c:\\users\\moi\\desktop\\mon espace de travail\\todo\\views\\todo\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{70D185EA-B1B9-43B9-8175-A87FBCCDF32D}|Todo.csproj|solutionrelative:views\\todo\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T17:25:58.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T17:24:42.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "add.cshtml",
+              "DocumentMoniker": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Todo\\add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\add.cshtml",
+              "ToolTip": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Todo\\add.cshtml",
+              "RelativeToolTip": "Views\\Todo\\add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T16:05:17.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAFkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T16:04:08.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "update.cshtml",
+              "DocumentMoniker": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Todo\\update.cshtml",
+              "RelativeDocumentMoniker": "Views\\Todo\\update.cshtml",
+              "ToolTip": "C:\\Users\\moi\\Desktop\\Mon Espace de Travail\\Todo\\Views\\Todo\\update.cshtml",
+              "RelativeToolTip": "Views\\Todo\\update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswCMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-10T16:04:06.942Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+﻿@model Todo.ModelView.Todo.TodoAddVm
+
+@{
+    ViewData["Title"] = "update";
+}
+
+<h1>Modifier Todo</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="update">
+
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-group">
+                <label asp-for="libellle"></label>
+                <input asp-for="libellle" class="form-control" />
+                <span asp-validation-for="libellle" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="description"></label>
+                <input asp-for="description" class="form-control" />
+                <span asp-validation-for="description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="state">Etat :</label>
+                <select asp-for="state" class="from-control" required>
+                    <option value="ToDo">ToDo</option>
+                    <option value="Doing">Doing</option>
+                    <option value="Done">Done</option>
+                </select>
+                <span asp-validation-for="state"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DateLimite"></label>
+                <input asp-for="DateLimite" class="form-control" type="date" />
+                <span asp-validation-for="DateLimite" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-2">
+                <input type="submit" value="Enregistrer" class="btn btn-primary" />
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Retour à la liste</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
